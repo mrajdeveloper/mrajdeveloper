@@ -31,7 +31,7 @@ Creative digital agency website focused on modern design, branding and digital s
 
 ### Packzy
 
-Shopify-to-WordPress redevelopment focused on professional UI/UX, responsive design, improved usability and a more cost-effective website solution.  
+WordPress-to-Shopify redevelopment focused on delivering a professional e-commerce experience through improved UI/UX, responsive design, enhanced usability, streamlined product and collection management, and a more refined shopping experience.
 🌐 [Visit Website](https://packzy.com.pk/)
 
 ### The North Walk
