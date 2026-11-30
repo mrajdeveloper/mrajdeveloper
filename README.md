@@ -68,5 +68,5 @@ The North Walk is a prominent retail shopping destination in Karachi. After the 
 ## 🤝 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/muhammad-aliakber-90b145231/) •
-[Instagram](https://www.instagram.com/__raj05__/) •
+[Instagram](https://www.instagram.com/__.raj05.__/) •
 [GitHub](https://github.com/mrajdeveloper)
